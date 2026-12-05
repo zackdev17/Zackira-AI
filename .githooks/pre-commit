@@ -1,0 +1,4 @@
+#!/bin/sh
+# ZACKIRA AI - auto-protect DONT_DELETE.ts and lib/guard.js before every commit
+node scripts/protectGuard.js || exit 1
+git add DONT_DELETE.ts lib/guard.js
