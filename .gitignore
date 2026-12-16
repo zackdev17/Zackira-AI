@@ -1,0 +1,14 @@
+node_modules/
+session/
+database/
+bin/
+.env
+cookies*.txt
+secure/
+
+fileproduk/*
+!fileproduk/README.txt
+dataproduk/*
+!dataproduk/_contoh.json
+stiker/*
+!stiker/README.txt
